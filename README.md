@@ -2,13 +2,17 @@
 
 ## Exemplo Delphi + MakerAI (gustavoeenriquez)
 
-Foi adicionado um exemplo pronto em:
+Foram adicionados exemplos prontos em:
 
 - `exemplos/delphi-makerai-console/DelphiMakerAiConsole.dpr`
+- `exemplos/delphi-makerai-vcl/DelphiMakerAiVcl.dpr`
+- `exemplos/delphi-makerai-fmx/DelphiMakerAiFmx.dpr`
 - `exemplos/delphi-makerai-console/README.md`
+- `exemplos/delphi-makerai-vcl/README.md`
+- `exemplos/delphi-makerai-fmx/README.md`
 
-Esse exemplo usa `TAiChatConnection` (conector universal do MakerAI) e mostra como:
+Esses exemplos usam `TAiChatConnection` (conector universal do MakerAI) e mostram como:
 
 - selecionar `DriverName` e `Model`;
 - configurar API key via variável de ambiente (`@OPENAI_API_KEY`, `@GEMINI_API_KEY`, etc.);
-- enviar prompt com `AddMessageAndRun(...)` e imprimir a resposta no console.
+- enviar prompt com `AddMessageAndRun(...)` e exibir resposta no console/GUI.
